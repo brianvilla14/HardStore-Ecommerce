@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HardStore - Proyecto Final</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+<body>
+    <button id="btn-theme" class="theme-toggle">🌙 Modo Oscuro</button>
+    <header class="header-gamer">
+        <h1>HardStore - Armado de PC</h1>
+        
+        <div class="buscador-container">
+            <input type="text" id="input-busqueda" placeholder="Buscar por nombre o categoría...">
+        </div>
+
+        <div class="filtros-categorias">
+            <button class="btn-filtro activo" data-categoria="todos">Todos</button>
+            <button class="btn-filtro" data-categoria="cpu">Procesadores</button>
+            <button class="btn-filtro" data-categoria="gpu">Placas de Video</button>
+            <button class="btn-filtro" data-categoria="ram">Memoria RAM</button>
+        </div>
+    </header>
+    <div class="container-principal">
+        <section id="catalogo">
+            <h2>Catálogo de Componentes</h2>
+            <div id="contenedor-productos" class="grilla-productos">
+                </div>
+        </section>
+
+        <aside id="carrito">
+            <h2>Tu Carrito</h2>
+            <ul id="lista-carrito"></ul>
+            <div class="totales">
+                <p>Total: $<span id="precio-total">0</span></p>
+                <div class="info-pagos">
+                <p>💳 Tarjeta de crédito o debito</p>
+                <p>🏦 Depósito o Transferencia <span class="descuento">(10% OFF)</span></p>
+                </div>
+                <div class="contenedor-cupon">
+                <input type="text" id="input-cupon" placeholder="Ingresar cupón (ej: PROMO10)">
+                <button id="btn-cupon">Aplicar</button>
+                </div>
+                <p id="mensaje-cupon"></p>
+                <button id="btn-comprar" class="btn-success">Finalizar Compra</button>
+                <button id="btn-vaciar" class="btn-danger">Vaciar Carrito</button>
+            </div>
+        </aside>
+    </div>
+    <a href="https://wa.me/5493716499028?text=Hola%20HardStore,%20tengo%20una%20consulta%20sobre%20un%20componente." 
+       class="btn-whatsapp" 
+       target="_blank" 
+       rel="noopener noreferrer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat de WhatsApp">
+    </a>
+    <footer>
+        <div class="footer-content">
+            <p>Desarrollado con 💻 y 🧉 por <strong>Brian Villamayor</strong></p>
+            <p>Proyecto Final - JavaScript | HardStore © 2026</p>
+            <div class="redes-sociales">
+                <a href="https://github.com/brianvilla14" target="_blank" rel="noopener noreferrer">Mi GitHub</a>
+                <a href="https://www.linkedin.com/in/brian-villamayor-9b0907244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
